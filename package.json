@@ -1,0 +1,11 @@
+{
+  "name": "contest-tracker-for-jira",
+  "version": "1.0.0",
+  "description": "Track contest deadlines inside Jira issues",
+  "main": "src/index.js",
+  "license": "MIT",
+  "dependencies": {
+    "@forge/api": "^4.0.0",
+    "@forge/resolver": "^1.6.0"
+  }
+}
